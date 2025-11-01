@@ -1,0 +1,19 @@
+// Firebase App Distribution Configuration
+// Add this to your android/app/build.gradle file in the android block
+
+firebaseAppDistribution {
+    // Optional: Configure release notes
+    releaseNotesFile = "./release-notes.txt"
+    
+    // Optional: Configure testers
+    testers = "your-email@example.com"
+    
+    // Optional: Configure tester groups
+    // groups = "qa-team, beta-testers"
+    
+    // Required: Your Firebase App ID
+    appId = "1:1028976833455:android:cdc2a698413314000eb55a"
+    
+    // Optional: Service account key for CI/CD
+    // serviceCredentialsFile = "./firebase-service-account.json"
+}

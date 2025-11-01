@@ -1,0 +1,29 @@
+Kiosk Mode Android App - Release Notes
+
+Version 1.0.0 - Initial Release
+- Full-screen kiosk mode for Android tablets
+- Locked navigation (no back button, no system access)
+- Landscape orientation optimized for Lenovo tablets
+- Touch-friendly interface with restaurant menu example
+- Firebase Analytics and Crashlytics integration
+- Ready for Android 15/16 deployment
+
+Features:
+✓ Immersive full-screen mode
+✓ Hardware back button disabled
+✓ Touch-optimized responsive design
+✓ Screen wake lock enabled
+✓ Tablet-specific optimizations
+
+Tested on:
+- Android 15/16
+- Lenovo tablets
+- Various screen sizes
+
+Installation:
+1. Download and install the APK
+2. Grant necessary permissions
+3. The app will launch in kiosk mode automatically
+
+Support:
+For any issues or questions, please contact your administrator.
